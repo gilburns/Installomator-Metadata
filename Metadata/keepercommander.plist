@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.keepersecurity.commander.launcher</string>
+	<key>AppName</key>
+	<string>Keeper Commander</string>
+	<key>Category</key>
+	<string>Security &amp; Privacy</string>
+	<key>Description</key>
+	<string>Command-line vault access for automation, control and power users. Access and manage your Keeper Vault programmatically using Keeper Commander, the CLI and SDK interface built for technical users, administrators and developers.</string>
+	<key>Documentation</key>
+	<string>https://www.keepersecurity.com/features/cli-vault-access/</string>
+	<key>Homepage</key>
+	<string>https://www.keepersecurity.com/</string>
+	<key>Keywords</key>
+	<string>command line,python,vault,api</string>
+	<key>PackageID</key>
+	<string>com.keepersecurity.commander.launcher</string>
+	<key>Privacy</key>
+	<string>https://www.keepersecurity.com/legal/terms-of-use/</string>
+	<key>Publisher</key>
+	<string>Keeper Security, Inc.</string>
+</dict>
+</plist>
