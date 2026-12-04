@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.topazlabs.Topaz-Video-AI</string>
+	<key>AppName</key>
+	<string>Topaz Video AI</string>
+	<key>Category</key>
+	<string>Video &amp; Screen Recording</string>
+	<key>Description</key>
+	<string>Topaz Video AI is a powerful video enhancing software for macOS.</string>
+	<key>Documentation</key>
+	<string>https://www.topazlabs.com/topaz-video</string>
+	<key>Homepage</key>
+	<string>https://www.topazlabs.com/</string>
+	<key>Keywords</key>
+	<string>Video, AI, Enhancing, Software, macOS, legacy</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string>https://www.topazlabs.com/privacy</string>
+	<key>Publisher</key>
+	<string>Topaz Labs</string>
+</dict>
+</plist>

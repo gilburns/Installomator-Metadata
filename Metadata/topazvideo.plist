@@ -3,21 +3,23 @@
 <plist version="1.0">
 <dict>
 	<key>AppID</key>
-	<string></string>
+	<string>com.topazlabs.Topaz-Video</string>
 	<key>AppName</key>
-	<string>Topaz Video AI</string>
+	<string>Topaz Video</string>
 	<key>Category</key>
 	<string>Video &amp; Screen Recording</string>
 	<key>Description</key>
-	<string>Topaz Video AI is a powerful video enhancing software for macOS.</string>
+	<string>Topaz Video is a professional, AI-powered video enhancement software that lets you denoise low-light footage, recover and upscale old archival videos to 4K, restore focus, and adjust frame rate by creating new frames out of thin air.</string>
 	<key>Documentation</key>
-	<string></string>
+	<string>https://www.topazlabs.com/topaz-video</string>
+	<key>Homepage</key>
+	<string>https://www.topazlabs.com/</string>
 	<key>Keywords</key>
-	<string>Video, AI, Enhancing, Software, macOS</string>
+	<string>Video, Enhancing, Software, macOS</string>
 	<key>PackageID</key>
-	<string></string>
+	<string>com.topazlabs.VStudioPackage</string>
 	<key>Privacy</key>
-	<string></string>
+	<string>https://www.topazlabs.com/privacy</string>
 	<key>Publisher</key>
 	<string>Topaz Labs</string>
 </dict>
