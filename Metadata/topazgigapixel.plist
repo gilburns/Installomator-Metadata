@@ -3,23 +3,23 @@
 <plist version="1.0">
 <dict>
 	<key>AppID</key>
-	<string>com.topazlabs.TopazGigapixelAI</string>
+	<string>com.topazlabs.TopazGigapixel</string>
 	<key>AppName</key>
-	<string>Topaz Gigapixel AI</string>
+	<string>Topaz Gigapixel</string>
 	<key>Category</key>
 	<string>Photos &amp; Media</string>
 	<key>Description</key>
-	<string>Topaz Gigapixel AI is an advanced image upscaling software for macOS.</string>
+	<string>Topaz Gigapixel is an advanced image upscaling software for macOS.</string>
 	<key>Documentation</key>
 	<string>https://help.topazlabs.com/hc/en-us/categories/360002903652-Topaz-Gigapixel-AI</string>
 	<key>Homepage</key>
-	<string>https://www.topazlabs.com/gigapixel-ai</string>
+	<string>https://www.topazlabs.com/</string>
 	<key>Keywords</key>
-	<string>image upscaling, Topaz Gigapixel AI, macOS, software</string>
+	<string>image upscaling, Topaz Gigapixel, AI, macOS, software</string>
 	<key>PackageID</key>
-	<string></string>
+	<string>com.topazlabs.TopazGigapixel</string>
 	<key>Privacy</key>
-	<string>https://www.topazlabs.com/privacy-policy</string>
+	<string>https://www.topazlabs.com/privacy</string>
 	<key>Publisher</key>
 	<string>Topaz Labs</string>
 </dict>
