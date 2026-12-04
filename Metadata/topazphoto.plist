@@ -3,21 +3,21 @@
 <plist version="1.0">
 <dict>
 	<key>AppID</key>
-	<string>com.topazlabs.TopazPhotoAI</string>
+	<string>com.topazlabs.TopazPhoto</string>
 	<key>AppName</key>
-	<string>Topaz Photo AI</string>
+	<string>Topaz Photo</string>
 	<key>Category</key>
 	<string>Photos &amp; Media</string>
 	<key>Description</key>
-	<string>Topaz Photo AI is a powerful image editing software that uses artificial intelligence to enhance and transform photos.</string>
+	<string>Topaz Photo is a powerful image editing software that uses artificial intelligence to enhance and transform photos.</string>
 	<key>Documentation</key>
 	<string>https://help.topazlabs.com/hc/en-us/categories/360001679792-Topaz-Software-Documentation</string>
 	<key>Keywords</key>
 	<string>photo editing, image enhancement, artificial intelligence, Topaz Labs</string>
 	<key>PackageID</key>
-	<string></string>
+	<string>com.topazlabs.TopazPhoto</string>
 	<key>Privacy</key>
-	<string>https://www.topazlabs.com/privacypolicy</string>
+	<string>https://www.topazlabs.com/privacy</string>
 	<key>Publisher</key>
 	<string>Topaz Labs</string>
 </dict>
