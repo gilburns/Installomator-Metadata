@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.curateit.CamSwitch</string>
+	<key>AppName</key>
+	<string>CamSwitch</string>
+	<key>Category</key>
+	<string>Video &amp; Screen Recording</string>
+	<key>Description</key>
+	<string>The multi-camera studio for Mac. Record, switch, present and stream on one Mac. Apple silicon Mac (M1 or later) running macOS 26 or later.</string>
+	<key>Documentation</key>
+	<string>https://camswitch.app/support/</string>
+	<key>Homepage</key>
+	<string>https://camswitch.app</string>
+	<key>Keywords</key>
+	<string>Camera,Facetime</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string>https://camswitch.app/privacy/</string>
+	<key>Publisher</key>
+	<string>CamSwitch</string>
+</dict>
+</plist>
