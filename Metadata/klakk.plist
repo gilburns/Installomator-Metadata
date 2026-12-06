@@ -19,7 +19,7 @@
 	<key>PackageID</key>
 	<string></string>
 	<key>Privacy</key>
-	<string></string>
+	<string>https://tryklack.com/privacy</string>
 	<key>Publisher</key>
 	<string>Klakk</string>
 </dict>
