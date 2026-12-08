@@ -5,7 +5,7 @@
 	<key>AppID</key>
 	<string>com.teamviewer.TeamViewerHost</string>
 	<key>AppName</key>
-	<string>TeamViewerHost</string>
+	<string>TeamViewerHost Custom</string>
 	<key>Category</key>
 	<string>Computer Management</string>
 	<key>Description</key>
