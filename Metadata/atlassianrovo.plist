@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.atlassian.rovo.desktop</string>
+	<key>AppName</key>
+	<string>Atlassian Rovo</string>
+	<key>Category</key>
+	<string>Productivity</string>
+	<key>Description</key>
+	<string>Rovo Desktop is the best way to access Rovo from your Windows or macOS device. It’s a dedicated spot to chat, manage agents, and complete tasks while staying connected to your workplace knowledge.</string>
+	<key>Documentation</key>
+	<string>https://support.atlassian.com/rovo/docs/get-started-with-rovo-desktop/</string>
+	<key>Homepage</key>
+	<string>https://www.atlassian.com/software/rovo/downloads</string>
+	<key>Keywords</key>
+	<string>Atlassian,Confluence,jira,agile,collaboration</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string>https://www.atlassian.com/legal/privacy-policy</string>
+	<key>Publisher</key>
+	<string>Atlassian</string>
+</dict>
+</plist>
