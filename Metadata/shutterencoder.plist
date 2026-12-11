@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.paulpacifico.shutterencoder</string>
+	<key>AppName</key>
+	<string>Shutter Encoder</string>
+	<key>Category</key>
+	<string>Utilities</string>
+	<key>Description</key>
+	<string>A converter designed by video editors.</string>
+	<key>Documentation</key>
+	<string>https://www.shutterencoder.com/documentation/</string>
+	<key>Homepage</key>
+	<string>https://www.shutterencoder.com</string>
+	<key>Keywords</key>
+	<string>FFmpeg,converter,video,audio</string>
+	<key>PackageID</key>
+	<string>com.paulpacifico.shutterencoder</string>
+	<key>Privacy</key>
+	<string></string>
+	<key>Publisher</key>
+	<string>Paul Pacifico</string>
+</dict>
+</plist>
