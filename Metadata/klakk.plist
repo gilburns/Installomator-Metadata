@@ -9,17 +9,17 @@
 	<key>Category</key>
 	<string>Utilities</string>
 	<key>Description</key>
-	<string>Satisfying sound with every keystroke</string>
+	<string>Plays keyboard sounds as you type on macOS.</string>
 	<key>Documentation</key>
-	<string>https://tryklack.com/faqs</string>
+	<string>https://tryklakk.com/en/blog/mac-direct-download-install-guide/</string>
 	<key>Homepage</key>
-	<string>https://tryklack.com</string>
+	<string>https://tryklakk.com/en/</string>
 	<key>Keywords</key>
 	<string>click,sound</string>
 	<key>PackageID</key>
 	<string></string>
 	<key>Privacy</key>
-	<string>https://tryklack.com/privacy</string>
+	<string>https://tryklakk.com/en/privacy/</string>
 	<key>Publisher</key>
 	<string>Klakk</string>
 </dict>
