@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.globaliptel.PlacetelSoftphone</string>
+	<key>AppName</key>
+	<string>Placetel Softphone</string>
+	<key>Category</key>
+	<string>Collaboration &amp; Social</string>
+	<key>Description</key>
+	<string>One download, one app – almost unlimited possibilities. Whether on the go on your smartphone, at home on your tablet, in the office on your PC or a Cisco desktop phone, the free Webex for Placetel app for desktop and mobile combines all communication channels in a user-friendly and secure all-in-one solution.</string>
+	<key>Documentation</key>
+	<string></string>
+	<key>Homepage</key>
+	<string>https://www.placetel.de/funktionen/apps</string>
+	<key>Keywords</key>
+	<string>softphone,voip,webex</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string>https://www.placetel.de/rechtliches/datenschutzerklaerung</string>
+	<key>Publisher</key>
+	<string>Gamma Placetel GmbH</string>
+</dict>
+</plist>
