@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.kage.shield</string>
+	<key>AppName</key>
+	<string>Kage</string>
+	<key>Category</key>
+	<string>Utilities</string>
+	<key>Description</key>
+	<string>Kage is a lightweight native macOS menu-bar engine that protects your connection metadata on untrusted networks while blocking spyware, hidden telemetry, and local network attacks in real time — working standalone at full wire speed or stacked on top of any corporate or personal VPN with zero configuration.</string>
+	<key>Documentation</key>
+	<string>https://gitlab.com/YKupriyanov/Kage/-/blob/main/README.md</string>
+	<key>Homepage</key>
+	<string>https://gitlab.com/YKupriyanov/Kage</string>
+	<key>Keywords</key>
+	<string>Network,Stealth,Telemetry,Shield</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string></string>
+	<key>Publisher</key>
+	<string>Yaroslav Kupriyanov</string>
+</dict>
+</plist>
