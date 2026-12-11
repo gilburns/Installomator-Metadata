@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>org.quba-viewer.quba.2</string>
+	<key>AppName</key>
+	<string>Quba</string>
+	<key>Category</key>
+	<string>Business</string>
+	<key>Description</key>
+	<string>Quba is a viewer for electronic invoices</string>
+	<key>Documentation</key>
+	<string></string>
+	<key>Homepage</key>
+	<string>https://github.com/ZUGFeRD/quba-viewer</string>
+	<key>Keywords</key>
+	<string>receipt,viewer,electronic</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string></string>
+	<key>Publisher</key>
+	<string>Jochen Staerk</string>
+</dict>
+</plist>
