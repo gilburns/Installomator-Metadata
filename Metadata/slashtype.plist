@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>co.founden.slashtype</string>
+	<key>AppName</key>
+	<string>Slashtype</string>
+	<key>Category</key>
+	<string>Productivity</string>
+	<key>Description</key>
+	<string>Slashtype is a text expander for Mac that keeps your snippets in one library in the cloud and types them on every Mac you use. Change one once, and it is changed everywhere.</string>
+	<key>Documentation</key>
+	<string></string>
+	<key>Homepage</key>
+	<string>https://slashtype.co</string>
+	<key>Keywords</key>
+	<string>text,expander,shared,team,snippet,cloud</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string>https://slashtype.co/legal/privacy</string>
+	<key>Publisher</key>
+	<string>Slashtype</string>
+</dict>
+</plist>
