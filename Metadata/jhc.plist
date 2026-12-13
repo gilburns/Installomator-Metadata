@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.jamfpse.jhc</string>
+	<key>AppName</key>
+	<string>jhc</string>
+	<key>Category</key>
+	<string>Computer Management</string>
+	<key>Description</key>
+	<string>jamfHelper Constructor</string>
+	<key>Documentation</key>
+	<string>https://github.com/BIG-RAT/jhc</string>
+	<key>Homepage</key>
+	<string>https://github.com/BIG-RAT/jhc</string>
+	<key>Keywords</key>
+	<string>jamf,helper,contruction</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string></string>
+	<key>Publisher</key>
+	<string>Leslie Helou</string>
+</dict>
+</plist>
