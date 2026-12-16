@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>ai.storyteller.pdfcraft</string>
+	<key>AppName</key>
+	<string>PdfCraft</string>
+	<key>Category</key>
+	<string>Productivity</string>
+	<key>Description</key>
+	<string>PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust</string>
+	<key>Documentation</key>
+	<string>https://github.com/storytold/pdfcraft</string>
+	<key>Homepage</key>
+	<string>https://getartcraft.com/apps/pdfcraft</string>
+	<key>Keywords</key>
+	<string>PDF, editor, reader, macOS</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string></string>
+	<key>Publisher</key>
+	<string>Artcraft</string>
+</dict>
+</plist>
