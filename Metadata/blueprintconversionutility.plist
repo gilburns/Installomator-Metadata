@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.jawheelr.blueprintcreator</string>
+	<key>AppName</key>
+	<string>Blueprint Conversion Utility</string>
+	<key>Category</key>
+	<string>Computer Management</string>
+	<key>Description</key>
+	<string>Blueprint Conversion Utility (BCU) is a macOS application for analyzing Jamf Pro computer and mobile-device Configuration Profiles and converting or taking them over as Jamf Platform Blueprints.</string>
+	<key>Documentation</key>
+	<string></string>
+	<key>Homepage</key>
+	<string>https://github.com/jawheelr/Blueprint-Conversion-Utility</string>
+	<key>Keywords</key>
+	<string>profiles,blueprints,conversion</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string></string>
+	<key>Publisher</key>
+	<string>Chubs</string>
+</dict>
+</plist>
