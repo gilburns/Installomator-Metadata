@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.gonitro.NitroPDFPro</string>
+	<key>AppName</key>
+	<string>Nitro PDF Pro</string>
+	<key>Category</key>
+	<string>Productivity</string>
+	<key>Description</key>
+	<string>Edit, convert, secure, and automate with the AI-powered PDF solution that includes everything teams need for faster, smarter work. Try free for 14 days. No credit card required, no hidden fees.</string>
+	<key>Documentation</key>
+	<string>https://www.gonitro.com/pdf</string>
+	<key>Homepage</key>
+	<string>https://www.gonitro.com</string>
+	<key>Keywords</key>
+	<string>pdf,edit,convert,share,automate</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string>https://www.gonitro.com/legal/overview</string>
+	<key>Publisher</key>
+	<string>Nitro Software, Inc.</string>
+</dict>
+</plist>
