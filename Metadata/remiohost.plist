@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.remio.server</string>
+	<key>AppName</key>
+	<string>Remio Host</string>
+	<key>Category</key>
+	<string>Computer Management</string>
+	<key>Description</key>
+	<string>Remio Remote Desktop - free native remote desktop app. Control a Mac, Windows PC or Linux computer from iPhone, iPad, Android, Mac, Windows, Apple TV or Apple Vision Pro. Official installers: Remio Host for macOS, Windows, Linux, Raspberry Pi, FreeBSD and Android, and Remio for Windows.</string>
+	<key>Documentation</key>
+	<string>https://remio.net/docs/getting-started</string>
+	<key>Homepage</key>
+	<string>https://remio.net</string>
+	<key>Keywords</key>
+	<string>screensharing,remote,encrypted</string>
+	<key>PackageID</key>
+	<string>com.remio.server</string>
+	<key>Privacy</key>
+	<string>https://remio.net/privacy</string>
+	<key>Publisher</key>
+	<string>Remio Company Limited</string>
+</dict>
+</plist>
