@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>net.tunnelblick.tunnelblick</string>
+	<key>AppName</key>
+	<string>Tunnelblick Stable</string>
+	<key>Category</key>
+	<string>Security &amp; Privacy</string>
+	<key>Description</key>
+	<string>Open-source VPN client for macOS</string>
+	<key>Documentation</key>
+	<string>https://tunnelblick.net/docs/Unofficial_Documentation.html</string>
+	<key>Homepage</key>
+	<string>https://www.tunnelblick.net/</string>
+	<key>Keywords</key>
+	<string>VPN, macOS, open-source</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string>https://tunnelblick.net/Privacy_Policy.html</string>
+	<key>Publisher</key>
+	<string>Tunnelblick</string>
+</dict>
+</plist>
