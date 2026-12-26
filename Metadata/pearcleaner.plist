@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>com.alienator88.Pearcleaner</string>
+	<key>AppName</key>
+	<string>Pearcleaner</string>
+	<key>Category</key>
+	<string>Utilities</string>
+	<key>Description</key>
+	<string>A free, source-available and fair-code licensed mac app cleaner</string>
+	<key>Documentation</key>
+	<string>https://github.com/alienator88/Pearcleaner</string>
+	<key>Homepage</key>
+	<string>https://itsalin.com/appInfo/?id=pearcleaner</string>
+	<key>Keywords</key>
+	<string>mac,app,cleaner,uninstall</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string></string>
+	<key>Publisher</key>
+	<string>Alin Lupascu</string>
+</dict>
+</plist>
