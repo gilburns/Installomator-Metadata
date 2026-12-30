@@ -3,7 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>AppID</key>
-	<string></string>
+	<string>com.realvnc.odserver</string>
+	<key>AppName</key>
+	<string>On-Demand-Assist-X.x.x-MacOSX-universal</string>
 	<key>Category</key>
 	<string>Computer Management</string>
 	<key>Description</key>
