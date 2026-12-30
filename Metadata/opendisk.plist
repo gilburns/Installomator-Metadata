@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppID</key>
+	<string>ideals.OpenDisk</string>
+	<key>AppName</key>
+	<string>OpenDisk</string>
+	<key>Category</key>
+	<string>Utilities</string>
+	<key>Description</key>
+	<string>OpenDisk maps your Mac in rings or a treemap. Find large folders and identical files, choose which copies to keep and review the rest before cleanup.</string>
+	<key>Documentation</key>
+	<string>https://opendisk.app/guides</string>
+	<key>Homepage</key>
+	<string>https://opendisk.app</string>
+	<key>Keywords</key>
+	<string>disk,usage,cleanup</string>
+	<key>PackageID</key>
+	<string></string>
+	<key>Privacy</key>
+	<string>https://opendisk.app/privacy</string>
+	<key>Publisher</key>
+	<string>OpenDisk</string>
+</dict>
+</plist>
